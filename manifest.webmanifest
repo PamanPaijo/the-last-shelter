@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "The Last Shelter",
+  "short_name": "Last Shelter",
+  "description": "Kisah bertahan hidup dengan pilihan bercabang di Bunker A-23.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#080b0d",
+  "theme_color": "#111513",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

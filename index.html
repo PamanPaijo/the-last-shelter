@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE LAST SHELTER — Interactive Branching Narrative v2.2</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#111513" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="brand">
+        <div>
+          <h1>THE LAST SHELTER</h1>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button type="button" id="btn-restart" class="btn btn-primary">Mulai Ulang</button>
+      </div>
+    </header>
+
+    <!-- Segment Progress Strip -->
+    <nav class="progress-strip" aria-label="Progres Segmen">
+      <div id="segment-steps" class="segment-steps"></div>
+    </nav>
+
+    <!-- Main Narrative Layout -->
+    <main class="main-grid">
+      <!-- Narrative & Choices Column -->
+      <section class="narrative-panel" aria-live="polite">
+        <div id="scene-header" class="scene-header"></div>
+        <div id="story-feed" class="story-feed"></div>
+        <div id="choices-container" class="choices-container"></div>
+        <div id="ending-container" class="ending-container hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Ending Codex Modal -->
+  <div id="codex-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="codex-title">
+    <div class="modal-backdrop" id="codex-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h2 id="codex-title">Kodeks 16 Ending — THE LAST SHELTER</h2>
+          <p class="muted-label">Setiap ending dihitung dari fakta aktual: Kepemimpinan, Persatuan, Evakuasi, dan Kondisi Bunker.</p>
+        </div>
+        <button type="button" id="btn-close-codex" class="btn btn-secondary">Tutup</button>
+      </div>
+      <div id="codex-grid" class="codex-grid"></div>
+    </div>
+  </div>
+
+  <script src="engine.js"></script>
+  <script src="narrative_data.js"></script>
+  <script src="app.js"></script>
+  <script>if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js"));</script>
+</body>
+</html>
