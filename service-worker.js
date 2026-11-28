@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = 'last-shelter-v1';
+const CACHE_NAME = 'last-shelter-v2';
 const APP_FILES = [
   './',
   './index.html',
